@@ -1,0 +1,17 @@
+# secrets: Google OAuth client and user token
+credentials.json
+credential.json
+token.json
+*.token
+
+# python
+__pycache__/
+*.pyc
+.venv/
+botenv/
+
+# audio scratch
+*.wav
+!assets/*.wav
+
+.DS_Store
